@@ -23,4 +23,3 @@ To understand event-driven programming, EventEmitter and the Node.js event loop.
 
 ## Result
 Successfully implemented event-driven programming and demonstrated the Node.js event loop.
-npm init -y
